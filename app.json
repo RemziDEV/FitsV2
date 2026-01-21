@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Farbora",
+    "slug": "farbora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.farbora.app",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Farbora needs access to your photo library to let you select and share images in your posts and stories.",
+        "NSPhotoLibraryAddUsageDescription": "Farbora needs access to save images to your photo library when you download or save content.",
+        "NSCameraUsageDescription": "Farbora needs access to your camera to let you take photos for your posts and stories.",
+        "NSUserTrackingUsageDescription": "Farbora uses tracking to provide personalized content and improve your experience. You can opt out in Settings.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.farbora.app"
+    }
+  }
+}
